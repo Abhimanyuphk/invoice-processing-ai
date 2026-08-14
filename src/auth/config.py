@@ -1,0 +1,5 @@
+import os
+
+ADMIN_EMAIL = os.getenv("INVOICE_ADMIN_EMAIL", "abhiphk5@gmail.com")
+ADMIN_MOBILE = os.getenv("INVOICE_ADMIN_MOBILE", "9693771319")
+ADMIN_PASSWORD = os.getenv("INVOICE_ADMIN_PASSWORD", "12345678")
