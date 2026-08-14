@@ -30,7 +30,7 @@ httpx>=0.28.1
 
 # Frontend
 streamlit>=1.47.1
-pillow>=11.3.0
+pillow>=12.3.0
 
 # AI / LLM
 langchain>=0.3.27
