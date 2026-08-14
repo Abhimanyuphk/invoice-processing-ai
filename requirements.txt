@@ -34,7 +34,7 @@ pillow>=11.3.0
 
 # AI / LLM
 langchain>=0.3.27
-langchain-google-vertexai>=2.0.28
+langchain-google-vertexai>=3.2.4
 langchain-community>=0.3.27
 chromadb>=1.0.16
 sentence-transformers>=5.0.0
